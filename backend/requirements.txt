@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+python-multipart
+librosa
+soundfile
+praat-parselmouth
+xgboost
+scikit-learn
+pandas
+numpy
+fpdf2
+SQLAlchemy
+bcrypt
+python-jose[cryptography]
+python-dotenv
+torch
